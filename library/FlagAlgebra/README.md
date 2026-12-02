@@ -11,11 +11,13 @@ Done (no `sorry`; axioms: propext, Classical.choice, Quot.sound):
   bound `C(N,m)·m·C(N-1,m-1)` on the overlap error).
 - `Blowup.lean`: `mono`, `bip2` (= 2β), `blowup`, and `bip2_blowup : bip2 (G[t]) = t^2 * bip2 G`.
 
+- `Products.lean`: `disjoint_pairs_eq` (flag product: disjoint extension pairs = split
+  `2m`-sets), `embCount` (labelled induced copies), `embCount_iso`, `sum_embCount` and
+  `chain_rule` (`C(n-k,l-k)·emb(H,G) = Σ_j emb(H,K_j)·#{S : G[S] ≅ K_j}`).
+
 Still missing for n = 5:
-- induced densities of small graphs, and identifying disjoint-pair counts with densities of
-  merged flags (the flag product);
 - a verified enumeration of the 12172 order-10 states used by the certificate;
 - the certificate itself (only partly published; full tables must be regenerated);
 - the Balogh–Clemen–Lidický density tails.
 
-Check a file with: `cd <formal-conjectures> && lake env lean <path>/Blowup.lean`.
+Build: `library/build.sh <path-to-formal-conjectures>` (oleans go to `library/.build`).
